@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Creative Agency</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+  <nav class="site-nav">
+    <div class="container nav__inner">
+      <a class="logo" href="index.html">⚡ Creative</a>
+      <div class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="#services">Services</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <i class="fa-solid fa-moon" id="themeIcon"></i>
+      </button>
+    </div>
+  </nav>
+
+  <header class="hero container">
+    <div class="hero__content">
+      <p class="badge">✦ Creative Agency</p>
+      <h1>Build your brand with <span class="gradient-text">clean, modern</span> design.</h1>
+      <p class="hero__text">Responsive layout, subtle animation, and a polished style crafted for small business, portfolio, or startup websites.</p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="#services"><i class="fa-solid fa-rocket"></i> Explore Services</a>
+        <a class="btn btn--ghost" href="contact.html"><i class="fa-solid fa-envelope"></i> Contact Us</a>
+      </div>
+      <div class="hero__stats">
+        <div class="stat"><strong>150+</strong><span>Projects Done</span></div>
+        <div class="stat"><strong>98%</strong><span>Client Satisfaction</span></div>
+        <div class="stat"><strong>5★</strong><span>Average Rating</span></div>
+      </div>
+    </div>
+    <div class="hero__visual">
+      <div class="visual-card">
+        <span><i class="fa-solid fa-star"></i> Top Quality</span>
+        <img src="images/hero.jpg" alt="Creative workspace" />
+        <div class="visual-card__badge">
+          <i class="fa-solid fa-check-circle"></i> Trusted by 150+ clients
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="services" class="section services">
+      <div class="container">
+        <div class="section-header">
+          <span>✦ Our Services</span>
+          <h2>Design, develop, and launch with confidence.</h2>
+          <p>Everything you need to build a powerful online presence.</p>
+        </div>
+        <div class="grid grid--3">
+          <a href="services/brand-strategy.html" class="card card--link animate-up">
+            <div class="card__icon"><i class="fa-solid fa-palette"></i></div>
+            <h3>Brand Strategy</h3>
+            <p>Clear messaging, professional identity, and digital storytelling that connects with your audience.</p>
+            <span class="card__link">Learn More →</span>
+          </a>
+          <a href="services/web-development.html" class="card card--link animate-up delay-1">
+            <div class="card__icon"><i class="fa-solid fa-code"></i></div>
+            <h3>Web Development</h3>
+            <p>Fast, responsive websites using modern HTML, CSS, and JavaScript for smooth interaction.</p>
+            <span class="card__link">Learn More →</span>
+          </a>
+          <a href="services/launch-support.html" class="card card--link animate-up delay-2">
+            <div class="card__icon"><i class="fa-solid fa-headset"></i></div>
+            <h3>Launch Support</h3>
+            <p>Ongoing support, updates, and optimization so your site stays polished and trusted.</p>
+            <span class="card__link">Learn More →</span>
+          </a>
+          <a href="services/seo-optimization.html" class="card card--link animate-up delay-1">
+            <div class="card__icon"><i class="fa-solid fa-magnifying-glass-chart"></i></div>
+            <h3>SEO Optimization</h3>
+            <p>Rank higher on search engines with proven strategies and technical SEO improvements.</p>
+            <span class="card__link">Learn More →</span>
+          </a>
+          <a href="services/ui-ux-design.html" class="card card--link animate-up delay-2">
+            <div class="card__icon"><i class="fa-solid fa-mobile-screen"></i></div>
+            <h3>UI/UX Design</h3>
+            <p>Beautiful, intuitive interfaces that delight users and drive conversions.</p>
+            <span class="card__link">Learn More →</span>
+          </a>
+          <a href="services/digital-marketing.html" class="card card--link animate-up delay-3">
+            <div class="card__icon"><i class="fa-solid fa-chart-line"></i></div>
+            <h3>Digital Marketing</h3>
+            <p>Grow your audience with targeted campaigns, social media, and content marketing.</p>
+            <span class="card__link">Learn More →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section features">
+      <div class="container grid grid--2">
+        <div class="feature-text animate-left">
+          <span>✦ Responsive by design</span>
+          <h2>Every screen looks <span class="gradient-text">great.</span></h2>
+          <p>From desktop to mobile, the layout adapts automatically with clean spacing, accessible typography, and touch-friendly buttons.</p>
+          <ul>
+            <li><i class="fa-solid fa-check"></i> Mobile-first UI</li>
+            <li><i class="fa-solid fa-check"></i> Fast interactions</li>
+            <li><i class="fa-solid fa-check"></i> Modern visual rhythm</li>
+            <li><i class="fa-solid fa-check"></i> Accessibility compliant</li>
+          </ul>
+          <a class="btn btn--primary" href="why-us.html"><i class="fa-solid fa-arrow-right"></i> Learn More About Us</a>
+        </div>
+        <div class="feature-card animate-right">
+          <a href="why-us.html#fluid" class="feature-card__item">
+            <h3><i class="fa-solid fa-layer-group"></i> Fluid layout</h3>
+            <p>Flexible sections that resize naturally across devices.</p>
+          </a>
+          <a href="why-us.html#motion" class="feature-card__item">
+            <h3><i class="fa-solid fa-wand-magic-sparkles"></i> Elegant motion</h3>
+            <p>Subtle animations improve the experience without distraction.</p>
+          </a>
+          <a href="why-us.html#contrast" class="feature-card__item">
+            <h3><i class="fa-solid fa-droplet"></i> Polished contrast</h3>
+            <p>A calm color palette that feels modern and energetic.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section testimonials">
+      <div class="container">
+        <div class="section-header">
+          <span>✦ Testimonials</span>
+          <h2>What our clients say.</h2>
+        </div>
+        <div class="grid grid--3">
+          <div class="testimonial-card animate-up">
+            <div class="stars">★★★★★</div>
+            <p>"Absolutely amazing work! Our website traffic doubled within a month."</p>
+            <div class="testimonial-author">
+              <img src="images/client1.jpg" alt="Client" />
+              <div><strong>Ahmed Khan</strong><span>CEO, TechStart</span></div>
+            </div>
+          </div>
+          <div class="testimonial-card animate-up delay-1">
+            <div class="stars">★★★★★</div>
+            <p>"Professional, fast, and the design is exactly what we envisioned."</p>
+            <div class="testimonial-author">
+              <img src="images/client2.jpg" alt="Client" />
+              <div><strong>Sara Ali</strong><span>Founder, BrandCo</span></div>
+            </div>
+          </div>
+          <div class="testimonial-card animate-up delay-2">
+            <div class="stars">★★★★★</div>
+            <p>"Best investment we made. The team is responsive and highly skilled."</p>
+            <div class="testimonial-author">
+              <img src="images/client3.jpg" alt="Client" />
+              <div><strong>Usman Raza</strong><span>Director, MediaHub</span></div>
+            </div>
+          </div>
+        </div>
+        <div style="text-align:center;margin-top:2.5rem">
+          <a href="testimonials.html" class="btn btn--ghost"><i class="fa-solid fa-comments"></i> View All Reviews</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cta-section">
+      <div class="container">
+        <div class="cta-card animate-up">
+          <h2>Ready to start your project?</h2>
+          <p>Send a message and get a design direction that feels bold, clear, and responsive.</p>
+          <div class="hero__actions" style="justify-content:center">
+            <a class="btn btn--primary" href="contact.html"><i class="fa-solid fa-paper-plane"></i> Get In Touch</a>
+            <a class="btn btn--ghost" href="about.html"><i class="fa-solid fa-users"></i> Meet The Team</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <p class="footer__brand">⚡ Creative Agency</p>
+        <p>Modern website design for businesses and startups with clean visuals and fast performance.</p>
+        <div class="social-links">
+          <a href="#"><i class="fa-brands fa-twitter"></i></a>
+          <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="#"><i class="fa-brands fa-github"></i></a>
+        </div>
+      </div>
+      <div>
+        <p class="footer__heading">Quick Links</p>
+        <div class="footer__links">
+          <a href="index.html">Home</a>
+          <a href="#services">Services</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+      <div>
+        <p class="footer__heading">Contact</p>
+        <p><i class="fa-solid fa-envelope"></i> hello@creative.com</p>
+        <p><i class="fa-solid fa-phone"></i> +92 300 1234567</p>
+        <p><i class="fa-solid fa-location-dot"></i> Lahore, Pakistan</p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2026 Creative Agency. Crafted with ❤️ for modern businesses.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
